@@ -1,7 +1,7 @@
 {
   "name": "bar-app",
-  "version": "1.0.0",
-  "main": "index.ts",
+  "version": "1.1.0",
+  "main": "expo-router/entry",
   "scripts": {
     "start": "expo start",
     "android": "expo start --android",
@@ -9,12 +9,35 @@
     "web": "expo start --web"
   },
   "dependencies": {
+    "@emailjs/browser": "^4.4.1",
+    "@expo-google-fonts/noto-sans-tc": "^0.4.3",
+    "@expo/metro-runtime": "~6.1.2",
+    "@react-navigation/native": "^7.2.3",
+    "babel-preset-expo": "^55.0.21",
+    "date-fns": "^4.1.0",
     "expo": "~54.0.33",
+    "expo-file-system": "^55.0.19",
+    "expo-font": "^55.0.7",
+    "expo-mail-composer": "^55.0.13",
+    "expo-router": "^55.0.14",
+    "expo-sharing": "^55.0.18",
+    "expo-sqlite": "^55.0.15",
     "expo-status-bar": "~3.0.9",
     "react": "19.1.0",
-    "react-native": "0.81.5"
+    "react-dom": "19.1.0",
+    "react-native": "0.81.5",
+    "react-native-gesture-handler": "^2.31.2",
+    "react-native-paper": "^5.15.2",
+    "react-native-reanimated": "^4.3.1",
+    "react-native-safe-area-context": "^5.7.0",
+    "react-native-screens": "^4.24.0",
+    "react-native-vector-icons": "^10.3.0",
+    "react-native-web": "~0.21.0",
+    "xlsx": "^0.18.5",
+    "zustand": "^5.0.13"
   },
   "devDependencies": {
+    "@babel/core": "^7.24.0",
     "@types/react": "~19.1.0",
     "typescript": "~5.9.2"
   },
